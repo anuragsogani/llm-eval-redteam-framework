@@ -1,0 +1,9 @@
+# Python gitignore
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.env
+.DS_Store
+*.log
